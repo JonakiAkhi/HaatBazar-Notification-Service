@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: com.Haat_Bazar.notification_service.service.NotificationServiceTest
--------------------------------------------------------------------------------
-Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.201 s -- in com.Haat_Bazar.notification_service.service.NotificationServiceTest
