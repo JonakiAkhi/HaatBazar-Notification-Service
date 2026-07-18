@@ -1,7 +1,7 @@
 # HaatBazar E-Commerce System
 
 ## Contributor
-Jonaki Das
+**Jonaki Das**
 
 ## My Responsibilities
 - Notification Service Development
@@ -16,15 +16,19 @@ Jonaki Das
 
 ## API Endpoint
 
-POST /api/notifications/send
+### Send Notification
 
-Request Body:
+**POST** `/api/notifications/send`
 
+#### Request Body
+
+```json
 {
   "email": "user@gmail.com",
   "subject": "OrderPlaced",
   "message": "Order Created Successfully"
 }
+```
 
 ## Technologies Used
 
@@ -42,17 +46,25 @@ Request Body:
 
 ## Project Structure
 
+```text
 HaatBazar-Ecommerce-System
 │
 ├── Haat-Bazar-Backend
-│ └── notification-service
+│   └── notification-service
 │
 └── Haat-Bazar-Frontend
+```
 
 ## Status
 
-Notification Service:
+### Notification Service
 - Running Successfully
-- Registered with Eureka
-- Connected to MySQL
+- Registered with Eureka Server
+- Connected to MySQL Database
 - API Tested Successfully
+
+## My Contribution Summary
+
+This repository contains my individual contribution to the HaatBazar E-Commerce project. My responsibilities included developing the Notification Service microservice and integrating the frontend components related to the notification module.
+
+The Notification Service has been successfully implemented, tested, connected with MySQL, and registered with Eureka Discovery Server.
