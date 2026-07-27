@@ -40,9 +40,10 @@
 - Eureka Server
 
 ### Frontend
-- HTML
-- CSS
-- JavaScript
+- React (Vite)
+- Tailwind CSS
+- Axios
+
 
 ## Project Structure
 
